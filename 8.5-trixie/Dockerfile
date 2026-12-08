@@ -1,4 +1,4 @@
-# Docker Hub: conchoid/docker-phpenv:v1-1-8.5.13-trixie
+# Docker Hub: conchoid/docker-phpenv:v1-3-8.5.13-trixie
 # Multi-architecture image (linux/amd64, linux/arm64). Build with buildx, see README.md.
 ARG TARGETARCH
 

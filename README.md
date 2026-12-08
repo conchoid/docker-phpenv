@@ -9,8 +9,8 @@ This repository contains Dockerfiles to install [madumlao/phpenv](https://github
 ```sh
 docker buildx build \
   --platform linux/amd64,linux/arm64 \
-  --output type=oci,dest=phpenv-oci.tar,name=conchoid/docker-phpenv:v1-1-8.5.13-trixie \
+  --output type=oci,dest=phpenv-oci.tar,name=conchoid/docker-phpenv:v1-3-8.5.13-trixie \
   -f 8.5-trixie/Dockerfile 8.5-trixie
 ```
 
-The result is an OCI image archive containing a multi-platform index. To push it to a registry instead, replace `--output` with `--push` and use `-t conchoid/docker-phpenv:v1-1-8.5.13-trixie`.
+The result is an OCI image archive containing a multi-platform index. To push it to a registry instead, replace `--output` with `--push` and use `-t conchoid/docker-phpenv:v1-3-8.5.13-trixie`.
